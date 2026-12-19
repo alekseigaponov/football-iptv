@@ -89,8 +89,6 @@ http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 http://38.211.118.56:50002/play/a0fa/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN 4
 http://181.78.197.59:8000/play/a07n/index.m3u8
-#EXTINF:-1 group-title="Football",ESPN 5 Latin America
-http://181.78.12.119:16123/play/ch19/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN 6 Latin America
 http://38.250.174.39:8199/play/a01a/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN Latin America Colombia
