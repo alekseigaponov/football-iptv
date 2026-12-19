@@ -95,6 +95,8 @@ http://181.78.12.119:16123/play/ch19/index.m3u8
 http://38.250.174.39:8199/play/a01a/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN Latin America Colombia
 http://181.78.211.244:8005/play/a08q/index.m3u8
+#EXTINF:-1 group-title="Football",ESPN Premium
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 #EXTINF:-1 group-title="Football",ESPN8: The Ocho
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 #EXTINF:-1 group-title="Football",ESPNU
@@ -161,8 +163,6 @@ https://cdn4.skygo.mn/live/disk1/VolumePlus/HLSv3-FTA/VolumePlus.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-tablo/playlist.m3u8
 #EXTINF:-1 group-title="Football",Nova Gold
 https://sktv.mxnticek.eu/new/stream.php?ch=NovaGold
-#EXTINF:-1 group-title="Football",ON Golf
-https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
 #EXTINF:-1 group-title="Football",Premier Sports
 https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
 #EXTINF:-1 group-title="Football",Premier Sports 2
@@ -177,3 +177,7 @@ http://85.117.61.84/setanta2/index.m3u8
 http://88.212.7.14/live/sport1_hun/index.m3u8
 #EXTINF:-1 group-title="Football",Tele Golfo RTG
 https://nrvideo1.newradio.it:1936/vmbjrayngd/vmbjrayngd/playlist.m3u8
+#EXTINF:-1 group-title="Football",TNT Sports Premium Argentina
+http://181.78.79.131:8000/play/a0q9
+#EXTINF:-1 group-title="Football",V Sport Golf
+http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
