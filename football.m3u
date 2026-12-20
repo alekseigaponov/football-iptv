@@ -21,6 +21,8 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
 http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
 #EXTINF:-1 group-title="Football",beIN Sports 4
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+#EXTINF:-1 group-title="Football",beIN Sports 4 Turk
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
 #EXTINF:-1 group-title="Football",beIN Sports 5
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
 #EXTINF:-1 group-title="Football",beIN Sports 6
@@ -79,6 +81,8 @@ https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
 http://92.83.151.161:8808/play/a041/index.m3u8
 #EXTINF:-1 group-title="Football",Entel Gol+
 http://186.33.57.100:8000/play/a2il/index.m3u8
+#EXTINF:-1 group-title="Football",ESPN
+http://212.5.144.156:8080/espn/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN 2
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN 2 Latin America Colombia
