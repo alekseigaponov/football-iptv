@@ -37,8 +37,6 @@ https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
 http://92.83.151.161:8808/play/a041/index.m3u8
 #EXTINF:-1 group-title="Football",Entel Gol+
 http://186.33.57.100:8000/play/a2il/index.m3u8
-#EXTINF:-1 group-title="Football",ESPN
-http://23.237.104.27:8080/USA_ESPN1/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN 2 [Резерв 1]
 http://23.237.104.27:8080/USA_ESPN2/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN 2 [Резерв 2]
