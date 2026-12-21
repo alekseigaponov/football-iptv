@@ -21,10 +21,16 @@ http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
 https://cdn4.skygo.mn/live/disk1/CNBC/HLSv3-FTA/CNBC.m3u8
 #EXTINF:-1 group-title="Football",Cricket Gold
 https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
+#EXTINF:-1 group-title="Football",DAZN 1 Spain
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
+#EXTINF:-1 group-title="Football",DAZN 3 Spain
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
 #EXTINF:-1 group-title="Football",DAZN Combat
 https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 #EXTINF:-1 group-title="Football",DAZN Darts x Pluto TV
 https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
+#EXTINF:-1 group-title="Football",DAZN F1
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
 #EXTINF:-1 group-title="Football",DAZN Heldinnen x Pluto TV
 https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
 #EXTINF:-1 group-title="Football",Digi Sport 1
@@ -32,8 +38,10 @@ http://92.83.151.161:8808/play/a041/index.m3u8
 #EXTINF:-1 group-title="Football",Entel Gol+
 http://186.33.57.100:8000/play/a2il/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN
-http://212.5.144.156:8080/espn/index.m3u8
-#EXTINF:-1 group-title="Football",ESPN 2
+http://23.237.104.27:8080/USA_ESPN1/index.m3u8
+#EXTINF:-1 group-title="Football",ESPN 2 [Резерв 1]
+http://23.237.104.27:8080/USA_ESPN2/index.m3u8
+#EXTINF:-1 group-title="Football",ESPN 2 [Резерв 2]
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN 2 Latin America Colombia
 http://38.211.118.56:50002/play/a0fa/index.m3u8
@@ -49,7 +57,9 @@ http://181.78.211.244:8005/play/a08q/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 #EXTINF:-1 group-title="Football",ESPN8: The Ocho
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
-#EXTINF:-1 group-title="Football",ESPNU
+#EXTINF:-1 group-title="Football",ESPNU [Резерв 1]
+http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8
+#EXTINF:-1 group-title="Football",ESPNU [Резерв 2]
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 #EXTINF:-1 group-title="Football",Eurosport 1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
@@ -87,6 +97,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playli
 http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
 #EXTINF:-1 group-title="Football",Fox Sports 1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+#EXTINF:-1 group-title="Football",Fox Sports 2
+http://23.237.104.27:8080/USA_FS1/index.m3u8
 #EXTINF:-1 group-title="Football",Fox Sports News
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
 #EXTINF:-1 group-title="Football",Golazo Network
@@ -111,7 +123,11 @@ https://sktv.mxnticek.eu/new/stream.php?ch=NovaGold
 https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
 #EXTINF:-1 group-title="Football",Premier Sports
 https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
-#EXTINF:-1 group-title="Football",Premier Sports 2
+#EXTINF:-1 group-title="Football",Premier Sports 1
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
+#EXTINF:-1 group-title="Football",Premier Sports 2 [Резерв 1]
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8
+#EXTINF:-1 group-title="Football",Premier Sports 2 [Резерв 2]
 https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
 #EXTINF:-1 group-title="Football",Prima Sport 1
 http://91.235.165.117:8001/play/a07x/index.m3u8
