@@ -95,6 +95,14 @@ http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN 2 Latin America Colombia
 http://38.211.118.56:50002/play/a0fa/index.m3u8
+#EXTINF:-1 group-title="Football",ESPN 3 Latin America
+http://38.250.174.39:8199/play/a01l/index.m3u8
+#EXTINF:-1 group-title="Football",ESPN 4 Latin America
+http://38.250.174.39:8199/play/a03i/index.m3u8
+#EXTINF:-1 group-title="Football",ESPN 6 Latin America
+http://38.250.174.39:8199/play/a01a/index.m3u8
+#EXTINF:-1 group-title="Football",ESPN Deportes
+http://168.228.194.242:48002/play/a0of/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN Latin America Colombia
 http://181.78.211.244:8005/play/a08q/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN Premium
@@ -163,8 +171,6 @@ https://cdn4.skygo.mn/live/disk1/VolumePlus/HLSv3-FTA/VolumePlus.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-tablo/playlist.m3u8
 #EXTINF:-1 group-title="Football",Nova Gold
 https://sktv.mxnticek.eu/new/stream.php?ch=NovaGold
-#EXTINF:-1 group-title="Football",ON Golf
-https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
 #EXTINF:-1 group-title="Football",Premier Sports
 https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
 #EXTINF:-1 group-title="Football",Premier Sports 1
