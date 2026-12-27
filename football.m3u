@@ -5,16 +5,12 @@ https://30a-tv.com/feeds/vidaa/golf.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Football",beIN Sports
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
-#EXTINF:-1 group-title="Football",beIN Sports 1
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
 #EXTINF:-1 group-title="Football",beIN Sports 1 France
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
 #EXTINF:-1 group-title="Football",beIN Sports 1 Turk
 http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
 #EXTINF:-1 group-title="Football",beIN Sports 2
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
-#EXTINF:-1 group-title="Football",beIN Sports 2 Turk
-http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
 #EXTINF:-1 group-title="Football",beIN Sports 3
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
 #EXTINF:-1 group-title="Football",beIN Sports 3 Turk
@@ -27,22 +23,16 @@ http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
 #EXTINF:-1 group-title="Football",beIN Sports 6
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
-#EXTINF:-1 group-title="Football",beIN Sports 7
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
 #EXTINF:-1 group-title="Football",beIN Sports 8
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
 #EXTINF:-1 group-title="Football",beIN Sports English 1
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
 #EXTINF:-1 group-title="Football",beIN Sports News
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
-#EXTINF:-1 group-title="Football",beIN Sports USA
-http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8
 #EXTINF:-1 group-title="Football",beIN SPORTS XTRA
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Football",beIN Sports Xtra 1
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
-#EXTINF:-1 group-title="Football",beIN Sports Xtra 2
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
 #EXTINF:-1 group-title="Football",beIN Sports Xtra 3
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
 #EXTINF:-1 group-title="Football",beIN Sports Xtra 4
@@ -113,9 +103,7 @@ http://181.78.211.244:8005/play/a08q/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 #EXTINF:-1 group-title="Football",ESPN8: The Ocho
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
-#EXTINF:-1 group-title="Football",ESPNU [Резерв 1]
-http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8
-#EXTINF:-1 group-title="Football",ESPNU [Резерв 2]
+#EXTINF:-1 group-title="Football",ESPNU
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 #EXTINF:-1 group-title="Football",Eurosport 1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
@@ -175,6 +163,10 @@ https://cdn4.skygo.mn/live/disk1/Khugjim/HLSv3-FTA/Khugjim.m3u8
 https://cdn4.skygo.mn/live/disk1/VolumePlus/HLSv3-FTA/VolumePlus.m3u8
 #EXTINF:-1 group-title="Football",MovieSphere Gold WFXT
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-tablo/playlist.m3u8
+#EXTINF:-1 group-title="Football",Nova Gold
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaGold
+#EXTINF:-1 group-title="Football",ON Golf
+https://vmttv.dpdns.org/tv360?id=vtvcab-23-golf-channel
 #EXTINF:-1 group-title="Football",Premier Sports
 https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
 #EXTINF:-1 group-title="Football",Premier Sports 1
