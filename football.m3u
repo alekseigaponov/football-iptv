@@ -37,12 +37,6 @@ http://23.237.104.27:8080/USA_ESPN2/index.m3u8
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN 2 Latin America Colombia
 http://38.211.118.56:50002/play/a0fa/index.m3u8
-#EXTINF:-1 group-title="Football",ESPN 3 Latin America
-http://38.250.174.39:8199/play/a01l/index.m3u8
-#EXTINF:-1 group-title="Football",ESPN 4 Latin America
-http://38.250.174.39:8199/play/a03i/index.m3u8
-#EXTINF:-1 group-title="Football",ESPN 6 Latin America
-http://38.250.174.39:8199/play/a01a/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN Deportes
 http://168.228.194.242:48002/play/a0of/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN Latin America Colombia
@@ -111,8 +105,6 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-ta
 https://sktv.mxnticek.eu/new/stream.php?ch=NovaGold
 #EXTINF:-1 group-title="Football",Premier Sports
 https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
-#EXTINF:-1 group-title="Football",Premier Sports 1
-http://94.130.33.171:8089/160/index.m3u8
 #EXTINF:-1 group-title="Football",Premier Sports 2
 https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
 #EXTINF:-1 group-title="Football",Prima Sport 1
@@ -121,8 +113,6 @@ http://91.235.165.117:8001/play/a07x/index.m3u8
 http://85.117.61.84/setanta3/index.m3u8
 #EXTINF:-1 group-title="Football",Setanta Sports+ Georgia
 http://85.117.61.84/setanta2/index.m3u8
-#EXTINF:-1 group-title="Football",Sky Sports Main Event
-http://94.130.33.171:8089/115/index.m3u8
 #EXTINF:-1 group-title="Football",Sport 1
 http://88.212.7.14/live/sport1_hun/index.m3u8
 #EXTINF:-1 group-title="Football",Tele Golfo RTG
