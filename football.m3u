@@ -3,8 +3,6 @@
 https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1 group-title="Football",5Gold
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Football",beIN Sports
-http://tamymo.info/live/tamymobd13qq/passbd13qq/6515348.m3u8
 #EXTINF:-1 group-title="Football",beIN SPORTS XTRA
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Football",beIN SPORTS XTRA en Espanol
@@ -31,8 +29,6 @@ https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
 #EXTINF:-1 group-title="Football",DAZN Heldinnen x Pluto TV
 https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
-#EXTINF:-1 group-title="Football",Digi Sport 1
-https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp
 #EXTINF:-1 group-title="Football",ESPN [Резерв 1]
 http://23.237.104.27:8080/USA_ESPN1/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN [Резерв 2]
@@ -115,6 +111,8 @@ https://cdn4.skygo.mn/live/disk1/Khugjim/HLSv3-FTA/Khugjim.m3u8
 https://cdn4.skygo.mn/live/disk1/VolumePlus/HLSv3-FTA/VolumePlus.m3u8
 #EXTINF:-1 group-title="Football",MovieSphere Gold WFXT
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-tablo/playlist.m3u8
+#EXTINF:-1 group-title="Football",Nova Gold
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaGold
 #EXTINF:-1 group-title="Football",Premier Sports 2
 https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
 #EXTINF:-1 group-title="Football",Prima Sport 1
