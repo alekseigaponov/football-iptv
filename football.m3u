@@ -3,6 +3,8 @@
 https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1 group-title="Football",5Gold
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Football",beIN Sports
+http://tamymo.info/live/tamymobd13qq/passbd13qq/6515348.m3u8
 #EXTINF:-1 group-title="Football",beIN SPORTS XTRA
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Football",beIN SPORTS XTRA en Espanol
@@ -29,6 +31,8 @@ https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
 #EXTINF:-1 group-title="Football",DAZN Heldinnen x Pluto TV
 https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
+#EXTINF:-1 group-title="Football",Digi Sport 1
+https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp
 #EXTINF:-1 group-title="Football",ESPN [Резерв 1]
 http://23.237.104.27:8080/USA_ESPN1/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN [Резерв 2]
@@ -47,6 +51,8 @@ http://38.250.174.39:8199/play/a03i/index.m3u8
 http://38.250.174.39:8199/play/a01a/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN 7 Latin America
 http://190.60.32.178:8178/play/a0hs/index.m3u8
+#EXTINF:-1 group-title="Football",ESPN Deportes
+http://168.228.194.242:48002/play/a0of/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN Latin America Colombia
 http://181.78.211.244:8005/play/a08q/index.m3u8
 #EXTINF:-1 group-title="Football",ESPN Premium
@@ -109,8 +115,6 @@ https://cdn4.skygo.mn/live/disk1/Khugjim/HLSv3-FTA/Khugjim.m3u8
 https://cdn4.skygo.mn/live/disk1/VolumePlus/HLSv3-FTA/VolumePlus.m3u8
 #EXTINF:-1 group-title="Football",MovieSphere Gold WFXT
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-tablo/playlist.m3u8
-#EXTINF:-1 group-title="Football",Nova Gold
-https://sktv.mxnticek.eu/new/stream.php?ch=NovaGold
 #EXTINF:-1 group-title="Football",Premier Sports 2
 https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
 #EXTINF:-1 group-title="Football",Prima Sport 1
@@ -121,13 +125,39 @@ http://45.195.139.56:8000/playlist.m3u8
 http://85.117.61.84/setanta3/index.m3u8
 #EXTINF:-1 group-title="Football",Setanta Sports+ Georgia
 http://85.117.61.84/setanta2/index.m3u8
+#EXTINF:-1 group-title="Football",Sky Sports Cricket
+http://15.204.22.117/stream/838/index.m3u8
+#EXTINF:-1 group-title="Football",Sky Sports F1
+http://15.204.22.117/stream/840/index.m3u8
+#EXTINF:-1 group-title="Football",Sky Sports Football
+http://15.204.22.117/stream/837/index.m3u8
+#EXTINF:-1 group-title="Football",Sky Sports Golf
+http://15.204.22.117:80/stream/839/index.m3u8
+#EXTINF:-1 group-title="Football",Sky Sports News
+http://15.204.22.117/stream/1530/index.m3u8
+#EXTINF:-1 group-title="Football",Sky Sports NFL
+http://15.204.22.117/stream/843/index.m3u8
+#EXTINF:-1 group-title="Football",Sky Sports Racing
+http://15.204.22.117/stream/845/index.m3u8
+#EXTINF:-1 group-title="Football",Sky Sports+
+http://15.204.22.117/stream/1531/index.m3u8
 #EXTINF:-1 group-title="Football",Sport 1
 http://88.212.7.14/live/sport1_hun/index.m3u8
 #EXTINF:-1 group-title="Football",Tele Golfo RTG
 https://nrvideo1.newradio.it:1936/vmbjrayngd/vmbjrayngd/playlist.m3u8
+#EXTINF:-1 group-title="Football",TNT Sports 1
+http://57.128.184.116:80/stream/729/index.m3u8
+#EXTINF:-1 group-title="Football",TNT Sports 2
+http://57.128.184.116/stream/730/index.m3u8
+#EXTINF:-1 group-title="Football",TNT Sports 3
+http://57.128.184.116/stream/731/index.m3u8
+#EXTINF:-1 group-title="Football",TNT Sports 4
+http://57.128.184.116/stream/732/index.m3u8
 #EXTINF:-1 group-title="Football",TNT Sports Premium
 https://streaming.onnethn.com/TNT_SPORTS/index.m3u8
 #EXTINF:-1 group-title="Football",TNT Sports Premium Argentina
 http://181.78.79.131:8000/play/a0q9
+#EXTINF:-1 group-title="Football",U&Gold
+http://85.237.89.70:9590/uk-s/Gold/index.m3u8
 #EXTINF:-1 group-title="Football",Universal Premiere
 http://45.130.161.15:8000/play/a03f/index.m3u8
